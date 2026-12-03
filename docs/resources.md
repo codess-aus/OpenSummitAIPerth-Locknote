@@ -43,6 +43,8 @@ Learning content is public; hands-on exercises may require licences, credits, en
 
 ## GitHub Docs for builders
 
+[GitHub Copilot Learning Hub](https://awesome-copilot.github.com/learning-hub/) brings together guides, tutorials and workshops on Copilot, agents, skills and automation.
+
 ### From a clear issue to a reviewable change
 
 [Starting GitHub Copilot sessions](https://docs.github.com/copilot/using-github-copilot/coding-agent/asking-copilot-to-create-a-pull-request) explains the available entry points. The keynote uses the issue-to-pull-request pattern; current agent surfaces may also support research and iteration before opening a pull request.
