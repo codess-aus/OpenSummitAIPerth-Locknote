@@ -35,12 +35,6 @@ For a focused exercise, use the module [Write effective prompts to achieve optim
 
 Workshop extension: create a scheduled draft, route it to a reviewer and explicitly handle rejection, missing inputs and connector failures. Confirm the timezone and test with synthetic data.
 
-### Build an agent with connected tools
-
-[Create agents with Microsoft Copilot Studio: online workshop](https://learn.microsoft.com/en-us/training/paths/power-virtual-agents-workshop/) provides hands-on activities with Copilot Studio and Power Automate. Follow it when a saved prompt needs approved knowledge, tools and a governed workflow.
-
-Learning content is public; hands-on exercises may require licences, credits, environments and administrator permissions. Verify prerequisites on the current learning path.
-
 ## GitHub Docs for builders
 
 [GitHub Copilot Learning Hub](https://awesome-copilot.github.com/learning-hub/) brings together guides, tutorials and workshops on Copilot, agents, skills and automation.
