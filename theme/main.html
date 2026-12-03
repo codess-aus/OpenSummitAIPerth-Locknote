@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b28">
+  <meta name="description" content="{{ config.site_description }}">
+  <meta property="og:title" content="{{ page.title }} | Michelle Sandford">
+  <meta property="og:description" content="{{ config.site_description }}">
+  <meta property="og:image" content="{{ config.site_url }}assets/world/arrival.webp">
+  <title>{{ page.title }} | Michelle Sandford</title>
+  <link rel="icon" href="{{ 'assets/favicon.svg' | url }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ 'css/story.css' | url }}">
+  <link rel="canonical" href="{{ page.canonical_url }}">
+  {% if page.is_homepage %}<link rel="preload" as="image" href="{{ 'assets/world/arrival.webp' | url }}">{% endif %}
+</head>
+<body class="{{ 'story-page' if page.is_homepage else 'resource-page' }}">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <canvas id="world" aria-hidden="true"></canvas>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="hud">
+    <a class="wordmark" href="{{ '.' | url }}" aria-label="Four Workflows home"><span class="brand-spark" aria-hidden="true">✦</span> FOUR / WORKFLOWS</a>
+    {% if page.is_homepage %}
+    <nav class="scene-nav" aria-label="Story chapters">
+      {% for scene in config.extra.scenes %}<a href="#{{ scene.id }}" title="{{ scene.label }}" aria-label="{{ loop.index }}: {{ scene.label }}"{% if loop.first %} aria-current="location"{% endif %}><span>{{ scene.label }}</span></a>{% endfor %}
+    </nav>
+    {% endif %}
+    <div class="hud-actions">
+      <a href="{{ 'resources/' | url }}">Resources <span aria-hidden="true">↗</span></a>
+      <button id="sound" hidden aria-pressed="false" aria-label="Enable optional spa soundscape">Sound off</button>
+      {% if page.is_homepage %}<button class="pitch-trigger" hidden>Play keynote <span aria-hidden="true">▷</span></button>{% endif %}
+    </div>
+  </header>
+  {% if page.is_homepage %}
+  <div id="entry" hidden>
+    <div class="gate-glow"></div>
+    <p class="eyebrow">OPEN SUMMIT AI PERTH · THE CLOSING CHAPTER</p>
+    <span class="gate-spark" aria-hidden="true">✦</span>
+    <h2>A little less busy.<br>A little more <em>possible.</em></h2>
+    <p>Take a breath. Your next chapter starts on the waterfront.</p>
+    <div class="button-row"><button id="enter-sound" class="button">Enter with sound</button><button id="enter-silent" class="button secondary">Enter silently</button></div>
+    <p class="micro">Optional synthesised spa music. Best with headphones.</p>
+    <button id="skip-intro" class="text-button">Skip intro ↗</button>
+  </div>
+  <div id="cold-open" hidden aria-label="Opening sequence">
+    <canvas id="intro-canvas" aria-hidden="true"></canvas>
+    <div class="intro-words"><p class="eyebrow">A JOB. A HANDOVER. A LITTLE ROOM TO BREATHE.</p><h2 id="intro-caption">We have enough tabs open.</h2><p>Four workflows worth stealing.</p></div>
+    <button id="skip-cold" class="button secondary">Skip intro ↗</button>
+  </div>
+  <main id="main">
+    {% for scene in config.extra.scenes %}
+    <section id="{{ scene.id }}" class="act act--{{ scene.id }} {{ 'hero' if loop.first else '' }} {{ 'finale' if loop.last else '' }}" aria-labelledby="title-{{ scene.id }}" data-hue="{{ scene.hue }}" data-energy="{{ scene.energy }}" data-density="{{ scene.density }}" data-meter="{{ scene.meter }}">
+      <picture class="scene-art">
+        <source media="(max-width: 700px)" srcset="{{ ('assets/world/' ~ scene.id ~ '-mobile.webp') | url }}">
+        <img src="{{ ('assets/world/' ~ scene.id ~ '.webp') | url }}" width="1600" height="1000" alt="{{ scene.alt }}" {% if loop.first %}fetchpriority="high"{% else %}loading="lazy"{% endif %}>
+      </picture>
+      <div class="scene-vignette"></div>
+      <div class="river-rings" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="act-content">
+        <p class="eyebrow"><span>{{ '%02d' | format(loop.index) }} / {{ '%02d' | format(config.extra.scenes | length) }}</span> {{ scene.kicker }}</p>
+        {% if loop.first %}<h1 id="title-{{ scene.id }}">{{ scene.title }} <em>{{ scene.emphasis }}</em></h1>{% else %}<h2 id="title-{{ scene.id }}">{{ scene.title }} <em>{{ scene.emphasis }}</em></h2>{% endif %}
+        <p class="lede">{{ scene.description }}</p>
+        {% if loop.first %}
+        <svg class="handover-line" viewBox="0 0 480 70" role="img" aria-label="One thread becomes four connected workflows"><path d="M5 38 C80 38 65 10 120 10 S170 60 220 38 S280 10 330 38 S405 65 470 20"/><circle cx="470" cy="20" r="5"/></svg>
+        {% endif %}
+        <div class="scene-body">{{ scene.body | safe }}</div>
+        {% if scene.prompts %}
+        <div class="recipes">
+          {% for prompt in scene.prompts %}
+          <article class="recipe">
+            <div class="recipe-heading"><h3>{{ prompt.label }}</h3><button class="copy-button" hidden aria-label="Copy {{ prompt.label }} prompt">Copy prompt ↗</button></div>
+            <pre tabindex="0">{{ prompt.text }}</pre>
+            <p class="check"><strong>Your final yes:</strong> {{ prompt.check }}</p>
+          </article>
+          {% endfor %}
+        </div>
+        {% endif %}
+        {% if loop.last %}<div class="button-row"><a class="button" href="{{ 'resources/' | url }}">Take the resources ↗</a><button class="button secondary pitch-trigger" hidden>Replay the 25-minute keynote ▷</button></div>{% endif %}
+      </div>
+      <div class="scene-footer"><span>{{ scene.footer }}</span><span aria-hidden="true">↓</span></div>
+    </section>
+    {% endfor %}
+  </main>
+  <aside class="story-meter" aria-label="Illustrative handover progress"><span class="meter-orbit" aria-hidden="true">✦</span><div><span class="micro">ROOM TO BREATHE · ILLUSTRATIVE</span><div class="meter-track"><span id="meter-fill"></span></div><span id="meter-label">01 / Ask</span></div></aside>
+  <dialog id="pitch" aria-labelledby="pitch-title">
+    <div class="pitch-stage">
+      <img id="pitch-art" src="{{ 'assets/world/arrival.webp' | url }}" alt="">
+      <div class="pitch-shade"></div>
+      <div class="pitch-caption"><p id="pitch-kicker" class="eyebrow"></p><h2 id="pitch-title"></h2><p id="pitch-summary"></p></div>
+      <div class="pitch-progress"><span id="pitch-progress"></span></div>
+    </div>
+    <div id="pitch-script" class="pitch-script"></div>
+    <div class="pitch-controls">
+      <button id="pitch-prev" aria-label="Previous act">←</button><button id="pitch-play">Play</button><button id="pitch-next" aria-label="Next act">→</button>
+      <span id="pitch-count" class="micro"></span>
+      <label><input id="narrate" type="checkbox"> Narrate</label>
+      <label class="voice-label">Voice <select id="voice" aria-label="Narration voice"><option value="">Browser default</option></select></label>
+      <label><input id="show-script" type="checkbox" checked> Script</label>
+      <button id="pitch-close" aria-label="Close keynote">Close ✕</button>
+    </div>
+    <p id="voice-status" class="micro" role="status">Narration is optional. Arrow keys navigate; Space plays or pauses; Escape closes.</p>
+  </dialog>
+  <script id="scene-data" type="application/json">{{ config.extra.scenes | tojson }}</script>
+  {% else %}
+  <main id="main" class="resources">
+    <p class="eyebrow">THE TAKE-HOME EDITION · KEEP THE FINAL YES</p>
+    {{ page.content }}
+  </main>
+  {% endif %}
+  <footer class="site-footer"><p>Made for a little more possible. <span>Michelle Sandford · Open Summit AI Perth · 3 December 2026</span></p><a href="{{ 'resources/' | url }}">Sources, prompts & connections ↗</a><p class="micro">Independent speaker material. Product availability and permissions vary by plan and organisation.</p></footer>
+  <div id="status" role="status" class="sr-only"></div>
+  <script src="{{ 'js/story.js' | url }}" defer></script>
+</body>
+</html>

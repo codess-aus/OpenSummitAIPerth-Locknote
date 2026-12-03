@@ -1,0 +1,16 @@
+site_name: Four Workflows Worth Stealing
+site_description: A golden-hour journey from asking AI questions to handing over real work. Michelle Sandford, Open Summit AI Perth.
+site_url: https://codess-aus.github.io/OpenSummitAIPerth-Locknote/
+use_directory_urls: true
+theme:
+  name: null
+  custom_dir: theme
+hooks:
+  - hooks.py
+nav:
+  - The experience: index.md
+  - Resources: resources.md
+plugins: []
+markdown_extensions:
+  - attr_list
+  - tables

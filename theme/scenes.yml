@@ -1,0 +1,343 @@
+- id: arrival
+  label: Arrive
+  kicker: OPEN SUMMIT AI PERTH · CLOSING KEYNOTE
+  title: Four workflows
+  emphasis: worth stealing.
+  description: Practical AI. From sole trader to enterprise. A little less busy. A little more possible.
+  duration: 45
+  hue: 39
+  energy: 0.6
+  density: 1
+  meter: 8
+  alt: Golden sunlight spills across the Swan River beside the blue boatshed, framed by a quiet desk and a small Octocat plush from the supplied keynote artwork.
+  footer: GOLDEN HOUR ON THE SWAN / SCROLL TO BEGIN
+  body: |
+    <p class="speaker">MICHELLE SANDFORD <span>Microsoft Developer Engagement Lead</span></p>
+    <div class="button-row"><a class="button" href="#workflows">Steal a workflow <span aria-hidden="true">↘</span></a><button class="button secondary pitch-trigger" hidden>Play the 25-minute keynote ▷</button></div>
+    <p class="micro event-line">3 DECEMBER 2026 · PERTH · BUILT TO TRY ON MONDAY</p>
+
+- id: workflows
+  label: Four workflows
+  kicker: THE PROMISE · SAME PATTERN, DIFFERENT SCALE
+  title: Not another list
+  emphasis: of AI tools.
+  description: Four jobs you can actually hand over. Four ways to get a little of your week back.
+  duration: 105
+  hue: 38
+  energy: 0.7
+  density: 0.95
+  meter: 14
+  alt: A warmly lit desk from the supplied slides, overlaid with flowing golden light.
+  footer: ONE CLEAR BRIEF / FOUR WAYS FORWARD
+  body: |
+    <nav class="workflow-index" aria-label="Choose a workflow">
+      <a href="#prep"><span>01</span><strong>Delegate the prep</strong><small>From scattered sources to one useful brief ↗</small></a>
+      <a href="#source"><span>02</span><strong>One source, many outputs</strong><small>Stop rewriting what you already know ↗</small></a>
+      <a href="#build"><span>03</span><strong>Build what you couldn't afford</strong><small>Turn a small idea into a reviewed change ↗</small></a>
+      <a href="#skill"><span>04</span><strong>Teach it once</strong><small>Make a good handover repeatable ↗</small></a>
+    </nav>
+    <p class="margin-note">Every recipe includes a sole-trader version, an enterprise version and the bit you still need to check.</p>
+
+- id: ladder
+  label: One step up
+  kicker: THE ONE IDEA · STOP ASKING, START HANDING OVER
+  title: Climb one step.
+  emphasis: Keep the final yes.
+  description: The move is not from human to machine. It's from doing every step yourself to defining the work and checking the result.
+  duration: 120
+  hue: 32
+  energy: 1.1
+  density: 0.9
+  meter: 24
+  alt: The Perth waterfront at sunset with illustrative threads of light.
+  footer: ASK → DRAFT → DELEGATE → PACKAGE → AUTOMATE
+  body: |
+    <ol class="ladder"><li><b>01</b><strong>Ask</strong><span>Find an answer.</span></li><li><b>02</b><strong>Draft</strong><span>Make something together.</span></li><li><b>03</b><strong>Delegate</strong><span>Hand over a whole job.</span></li><li><b>04</b><strong>Package</strong><span>Save the way it works.</span></li><li><b>05</b><strong>Automate</strong><span>Choose a safe trigger.</span></li></ol>
+    <p class="pull-quote">A chat answers your question.<br>A handover carries <em>the whole job.</em></p>
+    <p class="margin-note">Workshop pause · Name one job you repeat each week. Which step are you on now? Which single step could you move to next?</p>
+
+- id: brief
+  label: The brief
+  kicker: BEFORE YOU START · THE FIVE-PART HANDOVER
+  title: Brief it like
+  emphasis: a new colleague.
+  description: A capable colleague still needs context. Give the AI a finish line, a map and the places it must not go.
+  duration: 120
+  hue: 29
+  energy: 0.8
+  density: 0.9
+  meter: 32
+  alt: A laptop and notebook by the waterfront, overlaid with flowing light.
+  footer: THE MOST USEFUL LINE / TELL ME WHAT YOU COULDN'T FIND
+  body: |
+    <ol class="steps"><li><strong>The job</strong> What does finished look like? Make it observable.</li><li><strong>The sources</strong> Name the file, date, thread or approved folder. Confirm the tool can actually access it.</li><li><strong>The output</strong> Specify the audience, headings and format.</li><li><strong>The checks</strong> Ask for source references, gaps, contradictions and uncertainty.</li><li><strong>The limits</strong> Set tone, length and boundaries. Say what needs approval.</li></ol>
+    <p class="pull-quote">“List anything you couldn't find<br>or weren't sure about.”</p>
+  prompts:
+    - label: Your reusable briefing template
+      text: |
+        JOB: Produce [a specific deliverable] for [audience].
+        SOURCES: Use only [named, approved files or threads].
+        OUTPUT: Return [format, headings, length].
+        CHECKS: Cite the source for key claims and numbers.
+        List anything you couldn't find or weren't sure about.
+        LIMITS: Do not invent facts, change approved values,
+        send messages or commit us to a decision.
+        Ask me before taking any external action.
+      check: Replace every placeholder. If a source is inaccessible, supply an approved copy or stop that part of the task.
+
+- id: prep
+  label: Delegate
+  kicker: WORKFLOW 01 · DELEGATE THE PREP
+  title: Ten tabs open.
+  emphasis: One brief back.
+  description: Stop assembling the background yourself. Hand over the gathering, checking and first draft. Keep the decision.
+  duration: 210
+  hue: 35
+  energy: 1.2
+  density: 1
+  meter: 43
+  alt: A waterfront desk in warm light, with golden light trails.
+  footer: GATHER / CHECK / DRAFT / YOU DECIDE
+  body: |
+    <p class="tool-line">TOOL ROUTE · Microsoft 365 Copilot with approved Outlook, calendar and OneDrive sources</p>
+    <ol class="steps"><li><strong>Gather · 3 minutes</strong> Choose one real enquiry or meeting. Open the source thread and identify the correct calendar and comparison files.</li><li><strong>Check access · 2 minutes</strong> Use your approved business account. Attach or reference the sources explicitly; connectors, licences and permissions vary.</li><li><strong>Delegate · 3 minutes</strong> Ask for the finished deliverable, not a series of disconnected answers. Require a source-and-gaps section.</li><li><strong>Review · 7 minutes</strong> Compare dates, prices and commitments against the originals. Resolve missing information before you send anything.</li></ol>
+    <p class="margin-note">Success looks like: a draft you can correct, with visible evidence and honest gaps. Not a confident answer with invisible assumptions.</p>
+  prompts:
+    - label: Sole trader · Customer quote
+      text: |
+        Read the attached customer enquiry. Check my approved
+        diary for the requested dates and my last three quotes
+        for similar jobs in the folder I have shared.
+        Draft a quote with scope, itemised costs and open questions.
+        Cite the quote or diary entry behind each price and date.
+        Don't invent a price or promise availability.
+        List anything you couldn't find. Draft only; I approve sending.
+      check: Confirm availability, tax treatment, scope and every amount. Missing prices stay marked as missing.
+    - label: Enterprise · Board brief
+      text: |
+        Read this thread and the latest approved project report.
+        Write a one-page brief for Thursday's board meeting:
+        status, top risks and three decisions needed.
+        Cite the source and reporting date for each key figure.
+        Flag conflicting information and any figure you cannot verify.
+        Use only these sources. Do not send or modify anything.
+      check: Confirm the reporting period, decision owners and which risks require escalation. A summary is not board approval.
+
+- id: source
+  label: Reshape
+  kicker: WORKFLOW 02 · ONE SOURCE, MANY OUTPUTS
+  title: Keep the facts.
+  emphasis: Change the shape.
+  description: You're not asking AI to know your business. You're asking it to reshape what you already know.
+  duration: 180
+  hue: 25
+  energy: 1
+  density: 0.85
+  meter: 53
+  alt: The sunset waterfront with several flowing strands of golden light.
+  footer: ONE APPROVED SOURCE / MANY USEFUL VERSIONS
+  body: |
+    <p class="tool-line">TOOL ROUTE · Your approved AI writing tool + a source you own</p>
+    <ol class="steps"><li><strong>Choose the truth</strong> Use the current price list, approved policy or your own course notes. Remove unnecessary personal information.</li><li><strong>Name the audiences</strong> Tell it what each audience needs to do, not just how old they are or their job title.</li><li><strong>Lock the facts</strong> Mark prices, policy rules and quotations as immutable. Supply three examples if you want your voice.</li><li><strong>Compare before publishing</strong> Check every version against the same source. Count outputs, verify links and read it aloud.</li></ol>
+    <p class="pull-quote">Be creative with the format.<br><em>Not the facts.</em></p>
+  prompts:
+    - label: Sole trader · A price list, four formats
+      text: |
+        Use my attached, current price list as the only factual source.
+        Write a customer email, three short social posts,
+        five website FAQs and a counter sign.
+        Friendly, plain English, Australian spelling.
+        Preserve every price and condition exactly.
+        Don't add claims, offers or services. Mark missing details.
+        Return each format separately, followed by a facts checklist.
+      check: Match every price, condition and service to the approved list. There are four formats, with three posts and five FAQs.
+    - label: Enterprise · A policy, three audiences
+      text: |
+        Use only the attached approved travel policy.
+        Create versions for executives, frontline staff
+        and the training team. State the action each audience needs.
+        Quote the policy word for word wherever a rule applies.
+        Include policy section references and effective date.
+        Don't resolve ambiguities yourself; list them for the policy owner.
+        Drafts only, for review before distribution.
+      check: Have the policy owner verify exceptions, exact quotations, accessibility and effective dates.
+
+- id: build
+  label: Build
+  kicker: WORKFLOW 03 · BUILD WHAT YOU COULDN'T AFFORD
+  title: The small tool
+  emphasis: you kept putting off.
+  description: Describe the outcome in an issue. Let an agent prepare the change. Review the evidence before it becomes something people rely on.
+  duration: 165
+  hue: 205
+  energy: 1.2
+  density: 0.95
+  meter: 64
+  alt: Perth's illuminated skyline at night with amber and turquoise light trails.
+  footer: ISSUE / ASSIGN / AGENT WORKS / HUMAN REVIEWS
+  body: |
+    <p class="tool-line">TOOL ROUTE · GitHub Issues → GitHub Copilot cloud agent → reviewed pull request</p>
+    <ol class="steps"><li><strong>Write the contract</strong> Describe users, outcome, boundaries and acceptance criteria. Start with a low-risk change in a repository you control.</li><li><strong>Prepare the repository</strong> Add setup instructions and a working test command. Check your Copilot plan, organisational policies and repository access.</li><li><strong>Assign and inspect</strong> Assign the issue using the available Copilot workflow. Read the resulting diff and session evidence. Ask for changes when needed.</li><li><strong>Test and release deliberately</strong> Exercise the actual user journey. Check security, privacy, accessibility and failure cases. A pull request is not production readiness.</li></ol>
+    <p class="margin-note">Workshop substitution: no demo recording was supplied. Try a tiny documentation or validation change first, then inspect the resulting pull request. Never use real customer records in a practice repository.</p>
+  prompts:
+    - label: Sole trader · Studio booking prototype
+      text: |
+        Build a mobile-friendly studio booking prototype:
+        name, phone, class and date. Use synthetic data for this demo.
+        First propose how spreadsheet storage and email will work,
+        including authentication, privacy and failure handling.
+        Do not add credentials or send real messages.
+        Acceptance: labelled fields, keyboard use, validation,
+        duplicate-submit protection, clear success and error states.
+        Add tests and explain setup, costs and remaining production work.
+      check: Get a qualified reviewer before collecting personal data. A static GitHub Pages site alone cannot securely store bookings or email secrets.
+    - label: Enterprise · Framework upgrade
+      text: |
+        Upgrade the payments service to the current supported
+        stable framework version compatible with our constraints.
+        Identify breaking changes first. Keep behaviour unchanged.
+        Fix the affected code, run existing tests and add regression
+        tests for changed behaviour. Explain each change and risk.
+        Do not change secrets, payment rules or deployment settings.
+        Return a pull request with test evidence and rollback notes.
+      check: Engineers review the diff, dependency support policy, integration results and rollback plan before release.
+
+- id: engine
+  label: Under the hood
+  kicker: UNDER THE HOOD · THE AGENT DOES THE WORK
+  title: You still
+  emphasis: own the yes.
+  description: Context goes in. A proposed change comes back. Permission boundaries and human review are part of the workflow, not an afterthought.
+  duration: 45
+  hue: 210
+  energy: 0.8
+  density: 0.8
+  meter: 68
+  alt: A night-time waterfront scene with illustrative light trails.
+  footer: CONTEXT → PLAN → EDIT → TEST → PROPOSE → REVIEW
+  body: |
+    <div class="agent-path" aria-label="Agent workflow"><span>Issue + repository instructions</span><b>↓</b><span>Isolated working environment</span><b>↓</b><span>Plan · edit · run checks · iterate</span><b>↓</b><span>Proposed change + review evidence</span><b>↓</b><strong>Your decision</strong></div>
+    <p>Repository instructions explain conventions. Optional MCP connections can supply tools or context, but each connection is a separate access decision.</p>
+    <p class="margin-note">For the issue-to-pull-request cloud-agent flow described here: branch restrictions, workflow approvals and repository rules still matter. Agent surfaces and capabilities evolve; verify the current GitHub Docs and your organisation's settings. Don't assume every agent or mode has identical permissions.</p>
+
+- id: skill
+  label: Teach once
+  kicker: WORKFLOW 04 · TEACH IT ONCE
+  title: Stop repeating
+  emphasis: the handover.
+  description: The second time you explain the same job, write it down. A good reusable workflow starts as a good handover note.
+  duration: 210
+  hue: 170
+  energy: 0.7
+  density: 0.85
+  meter: 77
+  alt: A warmly lit waterfront desk overlaid with amber and turquoise light.
+  footer: INSTRUCTIONS ≠ SKILL ≠ SCHEDULE / CONNECT THEM DELIBERATELY
+  body: |
+    <p class="tool-line">TOOL ROUTE · Repository instructions or agent skills · approved scheduling via Power Automate or GitHub Actions</p>
+    <ol class="steps"><li><strong>Spot the repeat</strong> Pick one weekly job with predictable inputs, outputs and a clear owner.</li><li><strong>Write the recipe</strong> Save the five-part brief, one good example and the checks. In a supported Copilot repository, a skill lives in <code>.github/skills/&lt;skill-name&gt;/SKILL.md</code> with a YAML name and description.</li><li><strong>Test before scheduling</strong> Try a good input, a missing source and a contradictory number. Confirm it stops or flags the problem rather than inventing an answer.</li><li><strong>Add a separate trigger</strong> A skill does not schedule itself. Configure an approved workflow, connections, permissions, timezone, approval step and failure notification.</li><li><strong>Improve one line at a time</strong> Review a sample each week. Version your instructions and record what changed.</li></ol>
+    <p class="margin-note">A preference shapes how the AI works. A skill describes a repeatable task. An automation decides when to run it. None is a reason to grant unrestricted access.</p>
+  prompts:
+    - label: Sole trader · Customer-reply recipe
+      text: |
+        Draft replies to customer enquiries in my voice:
+        warm, short, Australian spelling.
+        Use only my approved FAQ and current price list.
+        Never invent an answer, promise a date or offer a discount.
+        If the answer is missing, draft "I'll call you back"
+        and tell me what information I need to check.
+        Return the draft, source references and open questions.
+        Never send it. I approve every customer-facing reply.
+      check: Test with an unavailable date, a missing price and a request outside your services before reusing the recipe.
+    - label: Enterprise · Monday pipeline review
+      text: |
+        For an approved Monday 8am workflow in our business timezone,
+        read the current pipeline report from the approved location.
+        Return the same structure each week: what changed,
+        top five risks, and actions grouped by owner.
+        Cite source rows and reporting dates. Reconcile totals using
+        approved spreadsheet calculations or code.
+        Flag missing or inconsistent values. Never guess.
+        Route the draft to the named reviewer; notify on failure.
+      check: Configure the schedule outside the prompt. Verify timezone, least-privilege access, reconciliation and the failure route.
+
+- id: rules
+  label: Three rules
+  kicker: THE GUARDRAILS · TRUST HAS A SHAPE
+  title: The safe option.
+  emphasis: The easy option.
+  description: Handing over more work means being more deliberate about what stays with you.
+  duration: 90
+  hue: 25
+  energy: 0.6
+  density: 0.7
+  meter: 81
+  alt: A night-time Perth skyline with strands of warm light.
+  footer: HUMAN APPROVAL / SOURCED NUMBERS / BUSINESS ACCOUNTS
+  body: |
+    <ol class="rules"><li><span>01</span><div><h3>A human approves anything that gets sent.</h3><p>Keep an explicit approval step before sending, publishing, spending or making a customer commitment. Know how to stop the workflow.</p></div></li><li><span>02</span><div><h3>Numbers come from the source.</h3><p>Quote the spreadsheet or calculate with code. Trace important figures to their source and reporting date. Fluency is not verification.</p></div></li><li><span>03</span><div><h3>Use business-controlled tools.</h3><p>Use your organisation's approved accounts, plans and data policies. For a sole trader, check the business service's actual terms and controls. A business label alone is not a security guarantee.</p></div></li></ol>
+
+- id: choose
+  label: Your first move
+  kicker: THE INTERACTIVE WORKBENCH · FIND YOUR FIRST MOVE
+  title: Where does
+  emphasis: your week hurt?
+  description: Pick the kind of work that keeps coming back. Make the first experiment small enough to finish.
+  duration: 90
+  hue: 175
+  energy: 0.6
+  density: 0.8
+  meter: 87
+  alt: The sunset waterfront with golden and turquoise light trails.
+  footer: A SIMULATION, NOT A PRODUCTIVITY CLAIM
+  body: |
+    <div class="workbench">
+      <label for="job-type">My recurring job is mostly...</label>
+      <select id="job-type"><option value="prep">Gathering scattered information</option><option value="source">Rewriting for different audiences</option><option value="build">Waiting for a small tool or fix</option><option value="skill">Explaining the same task again</option></select>
+      <p id="recommendation">Start with workflow 1: delegate the prep. Bring one enquiry, one diary and three relevant examples.</p>
+      <a id="recommendation-link" href="#prep">Open this recipe ↗</a>
+      <label for="minutes">Minutes currently spent per week <output id="minutes-value" for="minutes">120</output></label>
+      <input id="minutes" type="range" min="15" max="480" step="15" value="120">
+      <label for="review">Minutes still needed for review <output id="review-value" for="review">30</output></label>
+      <input id="review" type="range" min="0" max="480" step="15" value="30">
+      <div class="time-bars" aria-hidden="true"><div class="time-before"></div><div id="time-after"></div></div>
+      <p id="time-result" class="time-result" aria-live="polite">Illustrative difference: 90 minutes per week, before setup and rework.</p>
+      <p class="micro">Simple scenario: current minutes minus review minutes. This is not a measured saving or a forecast. Setup, generation and rework take time too; a negative result means this scenario adds work.</p>
+    </div>
+    <noscript><p>Text alternative: scattered information → delegate the prep; repeated rewriting → one source, many outputs; a missing tool → build; a repeated job → teach it once. At 120 current minutes minus 30 review minutes, the illustrative difference is 90 minutes, before setup and rework.</p></noscript>
+
+- id: monday
+  label: Monday
+  kicker: YOUR MONDAY CHALLENGE · JUST ONE JOB
+  title: Pick one job.
+  emphasis: Move it one step.
+  description: You don't need a transformation programme to begin. You need one task, one clear brief and a way to know if it helped.
+  duration: 75
+  hue: 165
+  energy: 0.6
+  density: 0.9
+  meter: 94
+  alt: Perth's night-time waterfront with flowing turquoise and amber light.
+  footer: "MONDAY: TRY IT / FRIDAY: CHECK WHAT CHANGED"
+  body: |
+    <ol class="steps"><li><strong>Monday · Choose</strong> Pick one low-risk weekly job. Record how long it takes now and what “good” looks like.</li><li><strong>Tuesday · Brief</strong> Gather approved sources. Write the five-part handover. Keep customer data out of a practice run.</li><li><strong>Wednesday · Run</strong> Try the workflow on a small example. Record the gaps, corrections and time spent reviewing.</li><li><strong>Thursday · Refine</strong> Improve one instruction. Try a missing-source case. Make sure a human owns the final yes.</li><li><strong>Friday · Decide</strong> Compare total effort and quality, including setup and rework. Keep it, change it or stop it.</li></ol>
+    <div class="commitment"><label for="my-job">The one job I'm handing over</label><input id="my-job" maxlength="180" placeholder="For example: Friday's customer-quote prep"><button id="download-plan" class="button" hidden>Download my Monday plan ↗</button><p class="micro">Your text stays in this page. No account, analytics or submission. The download is a plain-text file.</p></div>
+    <p class="pull-quote">Tell the person next to you.<br><em>Make it real.</em></p>
+
+- id: finale
+  label: Keep the yes
+  kicker: THE CLOSING CHAPTER · THANK YOU, PERTH
+  title: Hand over the job.
+  emphasis: Keep the final yes.
+  description: Don't leave with a list of tools. Leave with one job you've handed over.
+  duration: 45
+  hue: 170
+  energy: 0.45
+  density: 1
+  meter: 100
+  alt: The supplied Perth waterfront scene returns at blue hour, with glowing city lights, a warm desk lamp and a small Octocat plush watching the river.
+  footer: THE SAME RIVER / A LITTLE MORE ROOM TO BREATHE
+  body: |
+    <svg class="handover-line resolved" viewBox="0 0 480 70" role="img" aria-label="The scattered thread returns as a connected, flowing handover"><path d="M5 38 C80 38 65 10 120 10 S170 60 220 38 S280 10 330 38 S405 65 470 20"/><circle cx="470" cy="20" r="5"/></svg>
+    <p class="final-four">Delegate the prep. <span>Reshape what you know.</span><br>Build the small thing. <span>Teach it once.</span></p>
+    <p class="speaker">MICHELLE SANDFORD <span>Practical AI. Human judgement. Your next chapter.</span></p>
