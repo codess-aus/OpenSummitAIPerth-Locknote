@@ -57,6 +57,10 @@ Workshop extension: create a scheduled draft, route it to a reviewer and explici
 
 [Events that trigger workflows](https://docs.github.com/en/actions/writing-workflows/choosing-when-your-workflow-runs/events-that-trigger-workflows) explains GitHub Actions triggers. For scheduled automation, verify permissions, timezone behaviour and failure notifications. Scheduled runs are not an exact-time service-level guarantee.
 
+## What you can build in less than an hour
+
+The [COMSSA Hackathon 2026 showcase](https://codess-aus.github.io/COMSSA-Hackathon-2026/) is an example of a website built with AI in less than an hour. It brings together four hackathon concepts.
+
 ## Your first 30-minute practice
 
 1. **Five minutes:** choose a low-risk recurring job and one approved source. Write down what good looks like.
