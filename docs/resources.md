@@ -31,6 +31,8 @@ The workshop expands the talk's examples into practice activities. Timeboxes are
 
 For a focused exercise, use the module [Write effective prompts to achieve optimal results](https://learn.microsoft.com/en-us/training/modules/write-effective-prompts-do-more-prompting/). Its context, goal, source and expectations model complements the keynote's five-part handover.
 
+For business context, explore [Understand the foundations of generative AI for business leaders](https://learn.microsoft.com/en-us/training/modules/understand-foundations-generative-ai-business-leaders/) and [Leverage AI tools](https://learn.microsoft.com/en-us/training/modules/leverage-ai-tools/).
+
 ### Automate with an approval step
 
 [Automate a business process using Power Automate](https://learn.microsoft.com/en-us/training/paths/automate-process-power-automate/) introduces flows, approvals and working across sources. Use it after your manual recipe is reliable, not before.
