@@ -23,6 +23,8 @@ The workshop expands the talk's examples into practice activities. Timeboxes are
 
 ## Microsoft Learn paths
 
+[Transform business workflows with AI](https://learn.microsoft.com/en-gb/training/paths/transform-business-workflows-with-ai/) is a Microsoft Learn path for applying AI to business workflows.
+
 ### Build your prompting foundation
 
 [Build foundational generative AI skills](https://learn.microsoft.com/en-us/training/paths/explore-microsoft-365-copilot-business-chat/) is a learning path covering generative AI, responsible use, Copilot Chat and effective prompting. Start here if you're moving from asking questions to handing over a useful deliverable.
