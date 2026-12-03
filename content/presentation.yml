@@ -1,0 +1,92 @@
+arrival: |
+  Welcome to Four Workflows Worth Stealing, a practical journey from asking AI questions to handing over a whole job. Whether you work for yourself or in a large organisation, the aim is the same: a little less busy, and a little more possible.
+
+  Start with one task you know well. By the end, you'll have a clearer way to brief it, check the result and decide what to do next.
+
+workflows: |
+  What do you actually use AI for, day to day? Instead of starting with a list of tools, let's start with four jobs.
+
+  First, delegate the preparation: gather scattered information into a useful draft. Second, reshape one approved source for several audiences. Third, describe a small software change and review the result. Fourth, save good instructions so you don't have to explain the same job every week.
+
+  Each workflow can be adapted for a sole trader or a larger team. The scale changes, but the principles stay the same: give clear context, use approved sources, and keep a person responsible for the final decision.
+
+ladder: |
+  Think of five steps. At the first, you ask a question. At the second, you draft with AI. Both are useful, but they still leave you directing every small move.
+
+  At the third step, you delegate a whole job with a clear deliverable. At the fourth, you package the instructions so you or your team can reuse them. At the fifth, you choose a safe trigger or schedule for the work.
+
+  Moving up a step doesn't mean giving away judgement. It means spending less time assembling a first draft and more time checking whether it is right. Choose a recurring task and consider the next small step that would help.
+
+brief: |
+  A good handover gives a capable colleague enough context to succeed. Use the same idea when briefing an AI tool.
+
+  Name the job and describe what finished looks like. Identify the approved sources, such as a specific file, folder or thread. Specify the output: perhaps a table, a draft email or a one-page brief. Ask for checks, including references, contradictions and missing information. Finally, set the limits: tone, length, what must not change and which actions require approval.
+
+  Add this useful instruction: list anything you couldn't find or weren't sure about. A visible gap is easier to resolve than a confident assumption. Before you begin, confirm the tool can actually access the sources you named.
+
+prep: |
+  Workflow one is to delegate the preparation. When information is scattered across email, calendars and documents, ask for a draft that brings the pieces together.
+
+  First, identify the enquiry or meeting and the relevant approved sources. Then describe the finished deliverable. For example, ask for a status, next action, blockers and anything that changed. Require the draft to flag inaccessible sources and unanswered questions.
+
+  A sole trader might ask for a customer quote based on an enquiry, available dates and previous quotes. A larger team might ask for a one-page project brief with risks and decisions needed. In both cases, the first version is a starting point, not a promise.
+
+  Check dates, prices and commitments against the originals. Resolve gaps before sharing or sending anything. Access, connectors and permissions depend on your organisation and plan, so use approved accounts and only the information the task needs.
+
+source: |
+  Workflow two turns one source into several outputs. Rewriting the same facts for different audiences is a good candidate for a clear handover.
+
+  Choose one current, approved source. Say who each version is for, what they need to do, and what format will help them. Set boundaries around tone and length, and identify any facts, prices or wording that must not change.
+
+  A sole trader could turn an approved price list into a customer email, social posts and website questions, while keeping every price unchanged. An enterprise team could adapt a policy for executives, frontline staff and trainers, quoting the approved wording wherever a rule applies.
+
+  Compare each version with the source before publishing. Paraphrasing can change the meaning of a policy, and a fluent draft can still contain mistakes. If you want a particular voice, provide a few approved examples and explain what to avoid.
+
+build: |
+  Workflow three is to describe a small software change as a job. A well-written issue works much like a good brief: explain the problem, what a successful result should do, what must remain unchanged and how to check it.
+
+  GitHub Copilot's coding agent can work on an assigned issue and propose changes in a pull request. Review the code, tests and explanation before deciding whether to merge. The agent's output is a proposal, not a substitute for engineering judgement.
+
+  A sole trader might describe a mobile-friendly booking form using synthetic practice data. An enterprise team might choose a small test improvement or a dependency upgrade in an approved repository.
+
+  Start with a low-risk task. A booking prototype needs suitable security, privacy and backend design before real customers use it. For production software, an appropriately qualified person should review the change and its operational impact.
+
+engine: |
+  Under the hood, the coding agent works in an isolated environment, reads the issue and repository context, and proposes changes for review. It can use the tools and instructions available to it, and the pull request provides a place to inspect the work and request changes.
+
+  Repository permissions, branch protections and workflow approval settings still matter. Check the current GitHub documentation and your organisation's policies. The agent can help with the work; people remain accountable for the final decision.
+
+skill: |
+  Workflow four is to teach a repeatable job once. If you find yourself explaining the same requirements repeatedly, turn the successful handover into reusable instructions.
+
+  Start with a small recurring task. Describe the job, approved sources, output, checks and limits. Save the instructions in the tool your team uses, then try them against a representative example. Inspect the result and improve the instructions when you find a gap.
+
+  For a sole trader, that might be a customer reply drafted in a warm, concise voice using only the current FAQ and price list. If the answer is uncertain, it should say so rather than invent a promise.
+
+  For a larger team, it might be a weekly pipeline summary with consistent headings, changes, risks and actions by owner. Require numbers to be checked against the source. If you add a schedule or trigger, make sure permissions and approval steps are appropriate.
+
+  Reusable instructions are not a guarantee of a correct answer. They help make the task repeatable; the person reviewing the result still needs to check it.
+
+rules: |
+  Three rules keep the handover useful and responsible.
+
+  First, a person approves consequential actions, especially anything sent outside the organisation. Second, verify important numbers against their source, rather than relying on an AI response from memory. Third, use the business accounts and tools approved for the data involved.
+
+  The right controls depend on your work and your organisation. Make the safe path easy to follow, and never put sensitive information into an unapproved tool just to finish a practice exercise.
+
+choose: |
+  You don't need to try all four workflows at once. Choose the one that matches the friction in your week.
+
+  If you spend time gathering information before the work can start, delegate the preparation. If you rewrite the same facts for different people, start with one source and several outputs. If a small software fix stays on the backlog, describe it as a clear issue. If you repeat the same instructions every week, save them for reuse.
+
+  Whichever you choose, start with a clear brief, name the right sources and check the result.
+
+monday: |
+  Your challenge is to pick one recurring job and move it one step forward. If you're asking questions, try drafting. If you're drafting, try delegating a complete low-risk task. If you're already delegating, save the instructions so you can improve and reuse them.
+
+  Use the prompts and learning links in the resources page as a starting point. Adapt them to your work, replace the placeholders and decide what a successful, safely checked result looks like.
+
+finale: |
+  Four workflows: delegate the preparation, reshape one source, describe a small build and teach a repeatable job once.
+
+  The change is not simply asking a better question. It is handing over a well-defined job while keeping the final yes. Choose one task, make the first handover, and see what becomes possible.

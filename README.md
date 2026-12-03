@@ -16,4 +16,4 @@ mkdocs build --strict
 mkdocs serve
 ```
 
-Pushes to `main` run `.github/workflows/pages.yml` to build and deploy the site using GitHub Pages' Actions source. The scene model is in `theme/scenes.yml`; `hooks.py` builds a clean public presentation script from the private notes in `content/speakernotes.md` (outside `docs/`, so they are never published). The artwork brief lives in `content/art-prompts.md`.
+Pushes to `main` run `.github/workflows/pages.yml` to build and deploy the site using GitHub Pages' Actions source. The scene model is in `theme/scenes.yml`, and the audience-facing presentation text is in `content/presentation.yml`. Files outside `docs/` are not included in the Pages build, but remain visible in this public repository.

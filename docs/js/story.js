@@ -285,7 +285,7 @@
     function enter(withSound) {
       $("#enter-sound").disabled = true; $("#enter-silent").disabled = true;
       // Start audio inside the click gesture, but never wait for it: the intro always runs.
-      if (withSound) Sound.toggle(true).catch(() => {});
+      if (withSound) void Sound.toggle(true);
       if (reduced.matches) finishIntro(); else runIntro();
     }
     $("#enter-sound").onclick = () => enter(true);
