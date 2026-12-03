@@ -6,7 +6,7 @@ title: The resources. The recipes. Your next step.
 
 The practical companion to **Four Workflows Worth Stealing**, Michelle Sandford's closing keynote at Open Summit AI Perth, 3 December 2026.
 
-[Return to the cinematic workshop](index.md)
+[Return to the workshop](index.md)
 
 ## Start with one job
 
