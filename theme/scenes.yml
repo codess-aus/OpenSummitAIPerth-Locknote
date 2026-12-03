@@ -9,7 +9,7 @@
   energy: 0.6
   density: 1
   meter: 8
-  alt: Golden sunlight spills across the Swan River beside the blue boatshed, framed by a quiet desk and a small Octocat plush from the supplied keynote artwork.
+  alt: Golden sunlight spills across the Swan River beside the blue boatshed, framed by a quiet desk and a small Octocat plush.
   footer: GOLDEN HOUR ON THE SWAN / SCROLL TO BEGIN
   body: |
     <p class="speaker">MICHELLE SANDFORD <span>Microsoft Developer Engagement Lead</span></p>
@@ -27,7 +27,7 @@
   energy: 0.7
   density: 0.95
   meter: 14
-  alt: A warmly lit desk from the supplied slides, overlaid with flowing golden light.
+  alt: A warmly lit desk, overlaid with flowing golden light.
   footer: ONE CLEAR BRIEF / FOUR WAYS FORWARD
   body: |
     <nav class="workflow-index" aria-label="Choose a workflow">
@@ -178,7 +178,7 @@
   body: |
     <p class="tool-line">TOOL ROUTE · GitHub Issues → GitHub Copilot cloud agent → reviewed pull request</p>
     <ol class="steps"><li><strong>Write the contract</strong> Describe users, outcome, boundaries and acceptance criteria. Start with a low-risk change in a repository you control.</li><li><strong>Prepare the repository</strong> Add setup instructions and a working test command. Check your Copilot plan, organisational policies and repository access.</li><li><strong>Assign and inspect</strong> Assign the issue using the available Copilot workflow. Read the resulting diff and session evidence. Ask for changes when needed.</li><li><strong>Test and release deliberately</strong> Exercise the actual user journey. Check security, privacy, accessibility and failure cases. A pull request is not production readiness.</li></ol>
-    <p class="margin-note">Workshop substitution: no demo recording was supplied. Try a tiny documentation or validation change first, then inspect the resulting pull request. Never use real customer records in a practice repository.</p>
+    <p class="margin-note">Start small: try a tiny documentation or validation change first, then inspect the resulting pull request. Never use real customer records in a practice repository.</p>
   prompts:
     - label: Sole trader · Studio booking prototype
       text: |
@@ -335,7 +335,7 @@
   energy: 0.45
   density: 1
   meter: 100
-  alt: The supplied Perth waterfront scene returns at blue hour, with glowing city lights, a warm desk lamp and a small Octocat plush watching the river.
+  alt: The Perth waterfront scene returns at blue hour, with glowing city lights, a warm desk lamp and a small Octocat plush watching the river.
   footer: THE SAME RIVER / A LITTLE MORE ROOM TO BREATHE
   body: |
     <svg class="handover-line resolved" viewBox="0 0 480 70" role="img" aria-label="The scattered thread returns as a connected, flowing handover"><path d="M5 38 C80 38 65 10 120 10 S170 60 220 38 S280 10 330 38 S405 65 470 20"/><circle cx="470" cy="20" r="5"/></svg>

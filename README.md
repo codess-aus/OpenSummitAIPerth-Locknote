@@ -8,7 +8,7 @@ It's grounded in implementation and execution, so we don't really talk about the
 
 ## Website
 
-The MkDocs site turns the speaker notes into a scrollable workshop, with a 25-minute presentation mode and a resources page. Sound and narration are optional; the site works as a static GitHub Pages project.
+The MkDocs site turns the keynote into a scrollable workshop, with a 25-minute presentation mode and a resources page. Sound and narration are optional; the site works as a static GitHub Pages project.
 
 ```sh
 python -m pip install -r requirements.txt
@@ -16,4 +16,4 @@ mkdocs build --strict
 mkdocs serve
 ```
 
-Pushes to `main` run `.github/workflows/pages.yml` to build and deploy the site using GitHub Pages' Actions source. The scene model is in `theme/scenes.yml`; the original speaker notes are loaded by `hooks.py`. The current scene illustrations are provisional composites of the supplied slides. See `docs/art-prompts.md` for the missing bespoke artwork.
+Pushes to `main` run `.github/workflows/pages.yml` to build and deploy the site using GitHub Pages' Actions source. The scene model is in `theme/scenes.yml`; `hooks.py` builds a clean public presentation script from the private notes in `content/speakernotes.md` (outside `docs/`, so they are never published). The artwork brief lives in `content/art-prompts.md`.

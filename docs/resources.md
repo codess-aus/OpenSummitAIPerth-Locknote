@@ -6,7 +6,7 @@ title: The resources. The recipes. Your next step.
 
 The practical companion to **Four Workflows Worth Stealing**, Michelle Sandford's closing keynote at Open Summit AI Perth, 3 December 2026.
 
-[Return to the cinematic workshop](index.md) · [Read the original speaker notes](assets/speakernotes.md)
+[Return to the cinematic workshop](index.md)
 
 ## Start with one job
 
@@ -66,14 +66,6 @@ Learning content is public; hands-on exercises may require licences, credits, en
 5. **Five minutes:** save the improved instructions and name the person who gives the final yes.
 
 Do not connect live customer data, payment systems or external messaging just to complete an exercise. A booking-form prototype needs a secure backend and privacy review before real use. GitHub Pages serves static files; it is not a place for API keys or private customer records.
-
-## Original keynote artwork
-
-The visual direction comes from the supplied Perth waterfront slides: amber sunset, dark blue river, warm lamplight and the boatshed at blue hour. The scene artwork is provisional: it combines crops of those slides with procedural light effects rather than a complete set of bespoke illustrations. Decorative light paths and gauges are illustrative. [Artwork brief and prompts](art-prompts.md).
-
-[Opening slide](assets/1-title.png) · [Four workflows](assets/2-CTA.png) · [One step up](assets/3-OneIdea.png) · [Brief template](assets/4-brief.png) · [Delegate](assets/5-Delegate.png) · [Reshape](assets/6-Draft.png) · [Build](assets/7-Build.png) · [Agent diagram](assets/8-diagram.png) · [Teach once](assets/9-automate.png) · [Three rules](assets/10-3Rules.png) · [Choose](assets/11-Start.png) · [Monday challenge](assets/12-Monday.png) · [Closing slide](assets/13-end.png)
-
-The 25-minute presentation uses the original speaker notes. The original notes mention a demo recording, but no recording was supplied. Use that time for a live walkthrough or the suggested practice; this site does not pretend to include a video.
 
 ## Keep learning with Michelle
 

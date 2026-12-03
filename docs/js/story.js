@@ -282,9 +282,10 @@
       }
       introRaf = requestAnimationFrame(draw);
     }
-    async function enter(withSound) {
+    function enter(withSound) {
       $("#enter-sound").disabled = true; $("#enter-silent").disabled = true;
-      if (withSound) await Sound.toggle(true);
+      // Start audio inside the click gesture, but never wait for it: the intro always runs.
+      if (withSound) Sound.toggle(true).catch(() => {});
       if (reduced.matches) finishIntro(); else runIntro();
     }
     $("#enter-sound").onclick = () => enter(true);
